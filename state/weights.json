@@ -1,23 +1,23 @@
 {
  "pillar": {
-  "money": 0.626,
-  "animals": 1.172,
-  "records": 1.171
+  "money": 0.627,
+  "animals": 1.167,
+  "records": 1.175
  },
  "topic": {
-  "bigmac-expensive": 0.708,
-  "longest-living-animals": 0.964,
+  "bigmac-expensive": 0.709,
+  "longest-living-animals": 0.966,
   "bigmac-cheapest": 0.54,
-  "fastest-land-animals": 1.389,
-  "highest-mountains": 0.625,
-  "world-tallest-buildings": 0.768,
-  "deepest-lakes": 1.36,
-  "largest-countries": 2.098,
-  "eu-tallest-buildings": 0.78
+  "fastest-land-animals": 1.377,
+  "highest-mountains": 0.637,
+  "world-tallest-buildings": 0.784,
+  "deepest-lakes": 1.356,
+  "largest-countries": 2.08,
+  "eu-tallest-buildings": 0.762
  },
  "voice": {
-  "Adam": 0.911,
-  "Brian": 1.118
+  "Adam": 0.909,
+  "Brian": 1.12
  },
- "updated": "2026-12-14"
+ "updated": "2026-12-21"
 }
